@@ -1,0 +1,90 @@
+# Bisaya Numbers
+# Covers numbers 0-20 and then by tens up to 100
+
+numbers:
+  - value: 0
+    bisaya: "sero"
+  
+  - value: 1
+    bisaya: "usa"
+  
+  - value: 2
+    bisaya: "duha"
+  
+  - value: 3
+    bisaya: "tulo"
+  
+  - value: 4
+    bisaya: "upat"
+  
+  - value: 5
+    bisaya: "lima"
+  
+  - value: 6
+    bisaya: "anim"
+  
+  - value: 7
+    bisaya: "pito"
+  
+  - value: 8
+    bisaya: "walo"
+  
+  - value: 9
+    bisaya: "siyam"
+  
+  - value: 10
+    bisaya: "sampung"
+  
+  - value: 11
+    bisaya: "pang-isip"
+  
+  - value: 12
+    bisaya: "doce"
+  
+  - value: 13
+    bisaya: "trese"
+  
+  - value: 14
+    bisaya: "catorse"
+  
+  - value: 15
+    bisaya: "kinse"
+  
+  - value: 16
+    bisaya: "disiseis"
+  
+  - value: 17
+    bisaya: "disisite"
+  
+  - value: 18
+    bisaya: "disiocho"
+  
+  - value: 19
+    bisaya: "disinueve"
+  
+  - value: 20
+    bisaya: "bayente"
+  
+  - value: 30
+    bisaya: "tritenta"
+  
+  - value: 40
+    bisaya: "kuarenta"
+  
+  - value: 50
+    bisaya: "cincuenta"
+  
+  - value: 60
+    bisaya: "sesenta"
+  
+  - value: 70
+    bisaya: "setenta"
+  
+  - value: 80
+    bisaya: "ochenta"
+  
+  - value: 90
+    bisaya: "nobenta"
+  
+  - value: 100
+    bisaya: "siyento"

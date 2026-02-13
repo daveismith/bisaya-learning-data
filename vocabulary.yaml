@@ -1,0 +1,74 @@
+# Bisaya Vocabulary List
+# Add or modify entries as needed
+# Format: word, English translation, part of speech (noun, verb, adjective, etc.)
+
+vocabulary:
+  - word: "hello"
+    translation: "Hello"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+  
+  - word: "salamat"
+    translation: "Thank you"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+  
+  - word: "puwede"
+    translation: "Can/may/possible"
+    partOfSpeech: "verb"
+    difficulty: "easy"
+  
+  - word: "dagat"
+    translation: "Sea"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+  
+  - word: "balay"
+    translation: "House"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+  
+  - word: "tawo"
+    translation: "Person"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+  
+  - word: "buwan"
+    translation: "Month/moon"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+  
+  - word: "adlaw"
+    translation: "Day"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+  
+  - word: "maayo"
+    translation: "Good"
+    partOfSpeech: "adjective"
+    difficulty: "medium"
+  
+  - word: "dako"
+    translation: "Big"
+    partOfSpeech: "adjective"
+    difficulty: "easy"
+  
+  - word: "gamay"
+    translation: "Small"
+    partOfSpeech: "adjective"
+    difficulty: "easy"
+  
+  - word: "makinabang"
+    translation: "Benefit"
+    partOfSpeech: "verb"
+    difficulty: "hard"
+  
+  - word: "kinabukasan"
+    translation: "Tomorrow"
+    partOfSpeech: "noun"
+    difficulty: "medium"
+  
+  - word: "kagabi"
+    translation: "Last night"
+    partOfSpeech: "noun"
+    difficulty: "medium"

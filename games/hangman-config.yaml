@@ -1,0 +1,8 @@
+# Hangman Game Configuration
+# Adjust these settings as needed
+
+hangman:
+  maxWrongGuesses: 6
+  hintsAvailable: 1
+  focusDifficulty: "all" # easy, medium, hard, all
+  wordsPerSession: 5

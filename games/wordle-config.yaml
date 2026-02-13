@@ -1,0 +1,9 @@
+# Wordle Game Configuration
+# Adjust these settings as needed
+
+wordle:
+  maxAttempts: 6
+  hintsAvailable: 2
+  revealVowels: false
+  focusDifficulty: "all" # easy, medium, hard, all
+  wordsPerSession: 5
