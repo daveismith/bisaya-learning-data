@@ -3,7 +3,7 @@
 
 wordle:
   maxAttempts: 6
-  hintsAvailable: 2
+  hintsAvailable: 0
   revealVowels: false
   focusDifficulty: "all" # easy, medium, hard, all
   wordsPerSession: 5

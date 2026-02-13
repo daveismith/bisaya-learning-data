@@ -3,11 +3,321 @@
 # Format: word, English translation, part of speech (noun, verb, adjective, etc.)
 
 vocabulary:
-  - word: "hello"
-    translation: "Hello"
+  - word: "kaon"
+    translation: "Eat"
     partOfSpeech: "noun"
     difficulty: "easy"
   
+  - word: "inom"
+    translation: "Drink"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+
+  - word: "palit"
+    translation: "Buy"
+    partOfSpeech: "verb"
+    difficulty: "easy"
+
+  - word: "adto"
+    translation: "Go to"
+    partOfSpeech: "verb"
+    difficulty: "easy"
+
+  - word: "abot"
+    translation: "Arrive"
+    partOfSpeech: "verb"
+    difficulty: "medium"
+
+  - word: "balik"
+    translation: "Return"
+    partOfSpeech: "verb"
+    difficulty: "medium"
+
+  - word: "uli"
+    translation: "Go home"
+    partOfSpeech: "verb"
+    difficulty: "medium"
+
+  - word: "tan-aw"
+    translation: "Watch/see"
+    partOfSpeech: "verb"
+    difficulty: "medium"
+
+  - word: "sakay"
+    translation: "Ride"
+    partOfSpeech: "verb"
+    difficulty: "medium"
+
+  - word: "mata"
+    translation: "Eye"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+
+  - word: "lakaw"
+    translation: "Walk"
+    partOfSpeech: "verb"
+    difficulty: "medium"
+
+  - word: "higda"
+    translation: "Lie down"
+    partOfSpeech: "verb"
+    difficulty: "medium"
+
+  - word: "luto"
+    translation: "Cook"
+    partOfSpeech: "verb"
+    difficulty: "medium"
+
+  - word: "trabaho"
+    translation: "Work"
+    partOfSpeech: "noun"
+    difficulty: "medium"
+
+  - word: "simba"
+    translation: "worship/prayer"
+    partOfSpeech: "noun"
+    difficulty: "medium"
+
+  - word: "limpyo"
+    translation: "Clean"
+    partOfSpeech: "adjective"
+    difficulty: "medium"
+
+  - word: "kita"
+    translation: "See/meet"
+    partOfSpeech: "verb"
+    difficulty: "medium"
+
+  - word: "ilis"
+    translation: "Change/dress"
+    partOfSpeech: "verb"
+    difficulty: "medium"
+
+  - word: "andam"
+    translation: "Ready/prepared"
+    partOfSpeech: "adjective"
+    difficulty: "medium"
+
+  - word: "maneho"
+    translation: "Drive"
+    partOfSpeech: "verb"
+    difficulty: "medium"
+
+  - word: "basa"
+    translation: "Read"
+    partOfSpeech: "verb"
+    difficulty: "medium"
+
+  - word: "suroy"
+    translation: "Visit/Sightsee"
+    partOfSpeech: "verb"
+    difficulty: "medium"
+
+  - word: "human"
+    translation: "Finish/done"
+    partOfSpeech: "adjective"
+    difficulty: "medium"
+
+  - word: "ligo"
+    translation: "Shower/bathe"
+    partOfSpeech: "verb"
+    difficulty: "medium"
+
+  - word: "tulog"
+    translation: "Sleep"
+    partOfSpeech: "verb"
+    difficulty: "medium"
+
+  - word: "lipay"
+    translation: "Happy"
+    partOfSpeech: "adjective"
+    difficulty: "medium"
+
+  - word: "slide"
+    translation: "Slipped"
+    partOfSpeech: "adjective"
+    difficulty: "medium"
+
+  - word: "hagbong"
+    translation: "Fell down"
+    partOfSpeech: "adjective"
+    difficulty: "medium"
+
+  - word: "nutbrush"
+    translation: "Toothbrush"
+    partOfSpeech: "noun"
+    difficulty: "medium"
+
+  - word: "minaw"
+    translation: "Listen"
+    partOfSpeech: "verb"
+    difficulty: "medium"
+
+  - word: "hibalo"
+    translation: "Know"
+    partOfSpeech: "verb"
+    difficulty: "medium"
+
+  - word: "gusto"
+    translation: "Like/want"
+    partOfSpeech: "verb"
+    difficulty: "medium"
+
+  - word: "gutom"
+    translation: "Hungry"
+    partOfSpeech: "adjective"
+    difficulty: "medium"
+
+  - word: "ganahan"
+    translation: "Like/enjoy"
+    partOfSpeech: "verb"
+    difficulty: "medium"
+
+  - word: "buntag"
+    translation: "Morning"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+
+  - word: "udto"
+    translation: "Noon"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+
+  - word: "hapon"
+    translation: "Afternoon"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+
+  - word: "gabii"
+    translation: "Evening/night"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+
+  - word: "kaadlawn"
+    translation: "Midnight"
+    partOfSpeech: "noun"
+    difficulty: "medium"
+
+  - word: "ganiha"
+    translation: "Earlier"
+    partOfSpeech: "adverb"
+    difficulty: "medium"
+
+  - word: "karon"
+    translation: "Now"
+    partOfSpeech: "adverb"
+    difficulty: "medium"
+
+  - word: "unya"
+    translation: "Later"
+    partOfSpeech: "adverb"
+    difficulty: "medium"
+
+  - word: "gahapon"
+    translation: "Yesterday"
+    partOfSpeech: "adverb"
+    difficulty: "medium"
+
+  - word: "ugma"
+    translation: "Tomorrow"
+    partOfSpeech: "adverb"
+    difficulty: "medium"
+
+  - word: "lunes"
+    translation: "Monday"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+
+  - word: "martes"
+    translation: "Tuesday"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+
+  - word: "mierkules"
+    translation: "Wednesday"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+
+  - word: "huybes"
+    translation: "Thursday"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+
+  - word: "biyernes"
+    translation: "Friday"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+
+  - word: "sabado"
+    translation: "Saturday"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+
+  - word: "domingo"
+    translation: "Sunday"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+
+  - word: "enero"
+    translation: "January"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+
+  - word: "pebrero"
+    translation: "February"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+
+  - word: "marso"
+    translation: "March"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+
+  - word: "abril"
+    translation: "April"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+
+  - word: "mayo"
+    translation: "May"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+
+  - word: "hunyo"
+    translation: "June"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+
+  - word: "hulyo"
+    translation: "July"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+
+  - word: "agosto"
+    translation: "August"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+
+  - word: "septembre"
+    translation: "September"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+
+  - word: "oktubre"
+    translation: "October"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+
+  - word: "nobembre"
+    translation: "November"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+
+  - word: "disembre"
+    translation: "December"
+    partOfSpeech: "noun"
+    difficulty: "easy"
+
   - word: "salamat"
     translation: "Thank you"
     partOfSpeech: "noun"
